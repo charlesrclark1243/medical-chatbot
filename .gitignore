@@ -30,3 +30,6 @@
 *yarn-debug.log*
 *yarn-error.log*
 # ------------------------------------------------------------------------------
+
+# Source documents for the RAG index (not redistributed)
+data/*.pdf
